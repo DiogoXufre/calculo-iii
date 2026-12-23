@@ -1,0 +1,13 @@
+{
+  "name": "calculo-iii",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "@fontsource/stix-two-text": "5.3.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1"
+  }
+}
